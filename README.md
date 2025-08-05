@@ -26,18 +26,7 @@ AI Chatbot is a powerful and interactive chatbot application built with Next.js 
 
 For a quick overview of the AI Chatbot, watch the demo video below:
 
-<div align="center">
-  <video 
-    src="public/demo.mp4" 
-    width="100%" 
-    height="400" 
-    controls 
-    preload="metadata"
-    style="max-width: 800px; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);"
-  >
-    Your browser does not support the video tag.
-  </video>
-</div>
+https://github.com/user-attachments/assets/29d6febc-5418-43bc-9a8e-26a15f0af087
 
 ## Retrieval Augmented Generation (RAG)
 
