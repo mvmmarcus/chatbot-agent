@@ -1,4 +1,4 @@
-# AI Chatbot
+# Chatbot AI Agent
 
 ### <a href="https://ai-chatbot-mvmmarcus-projects.vercel.app" target="_blank" >Go to live demo ↗</a>
 
