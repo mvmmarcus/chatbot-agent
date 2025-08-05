@@ -20,6 +20,8 @@ AI Chatbot is a powerful and interactive chatbot application built with Next.js 
   <img src="https://img.shields.io/badge/-Testing%20Library-%23E33332?&style=for-the-badge&logo=testing-library&logoColor=white" alt="RTL">
 </div>
 
+### <a href="https://chatbot-agent-xi.vercel.app" target="_blank" >Go to live demo ↗</a>
+
 ## Demo Video
 
 For a quick overview of the AI Chatbot, watch the demo video below:
