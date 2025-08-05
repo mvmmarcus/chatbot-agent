@@ -1,7 +1,5 @@
 # Chatbot AI Agent
 
-### <a href="https://ai-chatbot-mvmmarcus-projects.vercel.app" target="_blank" >Go to live demo ↗</a>
-
 AI Chatbot is a powerful and interactive chatbot application built with Next.js and TypeScript. It leverages modern web technologies to provide a seamless chat experience with support for user sessions, message history, and access to a trained language model’s context. The language model learns from the provided `context.md` file and responds based on its content.
 
 <div align="center">
